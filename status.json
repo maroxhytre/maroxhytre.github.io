@@ -1,0 +1,4 @@
+{"updated":"2027-01-02T12:00:01Z","nodes":[
+ {"id":"N-01","status":"down","pulse":5,"note":"core"},
+ {"id":"N-02","status":"down","pulse":5,"note":"edge"},
+ {"id":"N-03","status":"away","pulse":5,"note":"standby"}]}
